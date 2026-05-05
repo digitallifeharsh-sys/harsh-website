@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Add Room</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-r from-blue-100 to-blue-300 min-h-screen flex justify-center items-center">
+
+<div class="bg-white p-10 rounded-3xl shadow-xl w-full max-w-xl">
+
+<h1 class="text-4xl font-bold text-center mb-8">
+🛏 Add Room
+</h1>
+
+<form action="/cat/add-room" method="POST" class="space-y-6">
+
+<div>
+<label class="block font-semibold mb-2">
+Room Name
+</label>
+
+<input
+type="text"
+name="room_name"
+placeholder="Deluxe Room"
+class="w-full border rounded-xl p-4"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Room Type
+</label>
+
+<select
+name="room_type"
+class="w-full border rounded-xl p-4"
+>
+<option>AC Room</option>
+<option>Non AC Room</option>
+<option>Suite</option>
+<option>Deluxe</option>
+</select>
+
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Price Per Night
+</label>
+
+<input
+type="number"
+name="price"
+placeholder="Enter price"
+class="w-full border rounded-xl p-4"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Capacity
+</label>
+
+<input
+type="number"
+name="capacity"
+placeholder="No of Guests"
+class="w-full border rounded-xl p-4"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Room Description
+</label>
+
+<textarea
+name="description"
+rows="4"
+placeholder="Room details"
+class="w-full border rounded-xl p-4"
+></textarea>
+</div>
+
+
+<button
+class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 rounded-xl">
+Add Room
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

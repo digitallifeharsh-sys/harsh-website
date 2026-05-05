@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Add Hotel</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-r from-blue-100 to-blue-300 min-h-screen flex justify-center items-center">
+
+<div class="bg-white p-10 rounded-3xl shadow-xl w-full max-w-2xl">
+
+<h1 class="text-4xl font-bold text-center mb-8">
+🏨 Add Hotel
+</h1>
+
+<form action="/cat/add_hotel" method="POST" enctype="multipart/form-data" class="space-y-6">
+
+
+<div>
+<label class="block font-semibold mb-2">
+Hotel Name
+</label>
+
+<input
+name="hotel_name"
+class="w-full border p-4 rounded-xl"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+City
+</label>
+
+<input
+name="city"
+class="w-full border p-4 rounded-xl"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Location
+</label>
+
+<input
+name="location"
+class="w-full border p-4 rounded-xl"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Short Description
+</label>
+
+<input
+name="short_desc"
+class="w-full border p-4 rounded-xl"
+/>
+</div>
+
+
+<div>
+<label class="block font-semibold mb-2">
+Long Description
+</label>
+
+<textarea
+name="long_desc"
+rows="4"
+class="w-full border p-4 rounded-xl"
+></textarea>
+</div>
+
+   <input type="file" name="file">
+
+
+<button type="submit"
+class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold">
+Add Hotel
+</button>
+
+
+</form>
+
+</div>
+
+</body>
+</html>

@@ -6,11 +6,18 @@
     <title>Document</title>
 </head>
 <body>
-    <%= people %>
-    <% for(let i=0; i<people; i++) { %>
-    <input type="text" name="person<%= i %>" value="<%= people[i] %>">
-    
-    <br/>
+
+    <form action="/submit" method="post">
+
+   <% for(let i=0; i<people; i++) { %>
+    <h3>person <%= i+1 %></h3>
+
+       <input type="text" placeholder="name" name="name<%= i %>"  pattern="[A-Za-z ]+"   required  >
+     <input type="text" placeholder="aadhar"  name="aadhar<%= i %>"  minlength="7"  required pattern="[0-9]{7,}"  >
+       <input type="text" placeholder="age"  name="age<%= i %>"  required   pattern="[0-9]+"  >
+    <br/> 
     <% } %>
+ <input type="hidden" name="total" value="<%=people%>">
+ <button type="submit">submit</button>
 </body>
 </html>
